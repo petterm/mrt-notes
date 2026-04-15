@@ -1,27 +1,5 @@
 {time:0:03,e,RAMPAGE_6}Rampage 6 - |cff40c7ebNeversaynoto|r {spell:80353}
 
-{time:0:02,e,RAMPAGE_1}Rampage 1 - |cffc79c6eKekkonenx|r {spell:114203}
-{time:0:10,e,RAMPAGE_1}Rampage 1 - |cffc79c6eKekkonenx|r {spell:97462}
-{time:0:02,e,RAMPAGE_2}Rampage 2 - |cffc79c6eMeche|r {spell:114203}
-{time:0:10,e,RAMPAGE_2}Rampage 2 - |cffc79c6eMeche|r {spell:97462}
-{time:0:02,e,RAMPAGE_3}Rampage 3 - |cfff58cbaMiwmcdoo|r {spell:31821}
-{time:0:10,e,RAMPAGE_3}Rampage 3 - |cff00ff96Okaasan|r {spell:115213}
-{time:0:02,e,RAMPAGE_4}Rampage 4 - |cffffffffXven|r {spell:62618}
-{time:0:10,e,RAMPAGE_4}Rampage 4 - |cffff7d0aLiwwinn|r {spell:740}
-{time:0:02,e,RAMPAGE_5}Rampage 5 - |cffc79c6eKekkonenx|r {spell:114203}  |cff0070deWyldana|r {spell:108281}
-{time:0:10,e,RAMPAGE_5}Rampage 5 - |cffc79c6eKekkonenx|r {spell:97462}  |cff0070deWyldana|r {spell:108280}
-{time:0:02,e,RAMPAGE_6}Rampage 6 - |cffc79c6eMeche|r {spell:114203}
-{time:0:10,e,RAMPAGE_6}Rampage 6 - |cffc79c6eMeche|r {spell:97462}
-
-|cffffff00Order:|r
-|cff40c7ebBlue|r > |cffee5555Red|r > |cff8787edPurple|r > |cff40c7ebBlue|r > |cffee5555Red|r > |cff55ee55Green|r > |cff40c7ebBlue|r
-
-
-
-
-
-{time:0:03,e,RAMPAGE_6}Rampage 6 - |cff40c7ebNeversaynoto|r {spell:80353}
-
 {time:0:02,e,RAMPAGE_1}Rampage 1 - 
 {time:0:10,e,RAMPAGE_1}Rampage 1 - 
 {time:0:02,e,RAMPAGE_2}Rampage 2 - 
