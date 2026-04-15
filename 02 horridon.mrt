@@ -1,0 +1,19 @@
+{time:00:03,SAA:137294:3}3rd door - |cff40c7ebNeversaynoto|r {spell:80353}
+{time:00:03,SAA:137294:1}1st door - |cffc79c6eKekkonenx|r {spell:114207}
+{time:00:03,SAA:137294:2}2nd door - |cffc79c6eMeche|r {spell:114207}
+ 
+{time:1:03}Dire Call 1 - 
+{time:1:03,SCC:137458:1}Dire Call 2 - |cffc79c6eKekkonenx|r {spell:114203} {spell:97462}
+{time:1:03,SCC:137458:2}Dire Call 3 - 
+{time:1:03,SCC:137458:3}Dire Call 4 - |cfff58cbaMiwmcdoo|r {spell:31821}  |cffff7d0aLiwwinn|r {spell:740}
+{time:1:03,SCC:137458:4}Dire Call 5 - 
+{time:0:08,SCC:136817:1}Bestial Cry 2 - |cffc79c6eMeche|r {spell:114203} {spell:97462}  |cffffffffXven|r {spell:15286}
+{time:0:08,SCC:136817:2}Bestial Cry 3 - |cffffffffXven|r {spell:15286}
+{time:0:08,SCC:136817:3}Bestial Cry 4 - |cffc79c6eKekkonenx|r {spell:114203} {spell:97462}
+
+{0}
+Macro:
+/targetexact Direhorn Spirit
+/cast SPELL
+/targetlasttarget
+{/0}

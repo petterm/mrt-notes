@@ -1,0 +1,74 @@
+{time:06:12}Phase 3 - |cff0070deWyldana|r {spell:2825}
+{time:00:03,SCC:136752:1}Cosmic Barrage 1 - |cffc79c6eKekkonenx|r {spell:97462} |cffc79c6eKekkonenx|r {spell:114203}
+{time:00:03,SCC:136752:2}Cosmic Barrage 2 - |cff0070deWyldana|r {spell:108280} |cff0070deWyldana|r {spell:108281} |cffc79c6eMeche|r {spell:97462} |cffc79c6eMeche|r {spell:114203}
+{time:00:03,SCC:136752:3}Cosmic Barrage 3 -   
+{time:00:03,SCC:136752:4}Cosmic Barrage 4 -  
+{time:00:03,SCC:136752:5}Cosmic Barrage 5 -  |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:00:03,SCC:136752:6}Cosmic Barrage 6 - |cffff7d0aYnnel|r {spell:740}
+{time:00:03,SCC:136752:7}Cosmic Barrage 7 - 
+{time:00:10,SAA:139412:1}Phase 2 start - |cffffffffGronk|r {spell:15286}
+{time:00:05,SCS:137491:1}Nuclear Inferno 1 - |cffc79c6eKekkonenx|r {spell:97462} |cffc79c6eKekkonenx|r {spell:114203} |cff0070deWyldana|r {spell:108280} |cff0070deWyldana|r {spell:108281} |cfffff569Kaula|r {spell:76577}
+{time:00:05,SCS:137491:2}Nuclear Inferno 2 - |cffc79c6eMeche|r {spell:97462} |cffc79c6eMeche|r {spell:114203}    
+{time:00:15,SCS:137491:2}Nuclear Inferno 2 -
+{time:00:05,SCS:137491:3}Nuclear Inferno 3 - |cffff7d0aYnnel|r {spell:740} |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:00:05,SCS:137531:1}Tidal Force 1 -  |cffffffffGronk|r {spell:15286} 
+{time:00:15,SCS:137531:1}Tidal Force 1 - 
+
+
+
+
+{time:06:12}Phase 3 - |cff0070deWyldana|r {spell:2825}
+Cosmic Barrage 1 -
+{time:0:03,SCS:136752:2}Cosmic Barrage 2 - 
+{time:0:03,SCC:136752:3}Cosmic Barrage 3 - |cffc79c6eMeche|r {spell:114203} |cffc79c6eMeche|r {spell:97462}
+{time:0:03,SCC:136752:4}Cosmic Barrage 4 - |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:0:03,SCC:136752:5}Cosmic Barrage 5 - |cff0070deWyldana|r {spell:108280} |cff0070deWyldana|r {spell:108281}
+Cosmic Barrage 6 -
+{time:00:03,SCC:136752:7}Cosmic Barrage 7 - |cffff7d0aYnnel|r {spell:740}
+Cosmic Barrage 8 -
+{time:00:10,SAA:139412:1}Phase 2 start - |cffffffffXven|r {spell:62618}
+{time:00:05,SCS:137491:1}Nuclear Inferno 1 - 
+{time:00:05,SCS:137491:2}Nuclear Inferno 2 - |cffc79c6eMeche|r {spell:97462} |cffc79c6eMeche|r {spell:114203}
+{time:00:05,SCS:137491:3}Nuclear Inferno 3 - |cfff58cbaMiwmcdoo|r {spell:31821} |cff0070deWyldana|r {spell:108280} |cff0070deWyldana|r {spell:108281}
+{time:00:05,SCS:137531:1}Tidal Force 1 -
+
+{time:0:00,SCS:137491:1} |cffc79c6eKekkonenx|r  {spell:114203}{spell:97462}
+{time:0:00,SCS:137491:2} |cffc79c6eMeche|r {spell:114203}{spell:97462}
+{time:0:00,SCS:137491:3} |cfff58cbaMiwmcdoo|r {spell:31821}
+
+|cffffff00Phase 3|r
+The rest of the spirits
+
+
+{time:06:12}Phase 3 - |cff0070deWyldfyre|r {spell:2825}
+Cosmic Barrage 1 -
+{time:0:03,SCS:136752:2}Cosmic Barrage 2 - |cffc79c6eKekkonenx|r {spell:114203} |cffc79c6eKekkonenx|r {spell:97462}
+{time:0:03,SCC:136752:3}Cosmic Barrage 3 - |cffc79c6eMeche|r {spell:114203} |cffc79c6eMeche|r {spell:97462}
+{time:0:03,SCC:136752:4}Cosmic Barrage 4 - |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:0:03,SCC:136752:5}Cosmic Barrage 5 - |cff0070deWyldana|r {spell:108280} |cff0070deWyldana|r {spell:108281}
+Cosmic Barrage 6 -
+{time:00:03,SCC:136752:7}Cosmic Barrage 7 - |cffff7d0aDeezwhisker|r  {spell:740}
+Cosmic Barrage 8 -
+{time:00:10,SAA:139412:1}Phase 2 start -
+{time:00:05,SCS:137491:1}Nuclear Inferno 1 - |cffc79c6eKekkonenx|r {spell:97462} |cffc79c6eKekkonenx|r {spell:114203}
+{time:00:05,SCS:137491:2}Nuclear Inferno 2 - |cffc79c6eMeche|r {spell:97462} |cffc79c6eMeche|r {spell:114203}
+{time:00:05,SCS:137491:3}Nuclear Inferno 3 - |cffffffffXven|r {spell:62618}
+{time:00:05,SCS:137531:1}Tidal Force 1 - |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:00:011,SCS:137531:1}Tidal Force 1 - |cff0070deWyldana|r {spell:108280} |cff0070deWyldana|r {spell:108281}
+
+
+{time:00:03}Lust on Pull - |cff40c7ebNeversaynoto|r {spell:80353}
+{time:0:03,SCC:136752:1}Cosmic Barrage 1 -
+{time:0:03,SCS:136752:2}Cosmic Barrage 2 - |cffc79c6eKekkonenx|r  {spell:114203}{spell:97462}
+{time:0:03,SCC:136752:3}Cosmic Barrage 3 - |cffc79c6eMeche|r {spell:114203} |cffc79c6eMeche|r {spell:97462}
+{time:0:03,SCC:136752:4}Cosmic Barrage 4 - |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:0:03,SCC:136752:5}Cosmic Barrage 5 - |cffff7d0aLiwwinn|r {spell:740}
+{time:0:03,SCC:136752:6}Cosmic Barrage 6 - 
+{time:0:03,SCC:136752:7}Cosmic Barrage 7 - 
+{time:0:03,SCC:136752:8}Cosmic Barrage 8 -
+{time:00:05,SCS:137491:1}Nuclear Inferno 1 - |cffc79c6eKekkonenx|r  {spell:114203}{spell:97462}
+{time:00:05,SCS:137491:2}Nuclear Inferno 2 - |cffffffffXven|r {spell:62618}
+{time:00:05,SCS:137491:3}Nuclear Inferno 3 - |cfff58cbaMiwmcdoo|r {spell:31821}
+{time:00:05,SCS:137531:1}Tidal Force 1 - |cffc79c6eMeche|r {spell:97462} |cffc79c6eMeche|r {spell:114203}
+{time:00:15,SCS:137531:1}Tidal Force 1 - |cffff7d0aLiwwinn|r {spell:740}
+
