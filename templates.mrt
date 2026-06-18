@@ -14,6 +14,9 @@
 |cff0070deKaula|r {spell:108281}
 # PW: Barrier 3m
 |cffffffffXven|r {spell:62618}
+|cffffffffMiwp|r {spell:62618}
+# Spirit Shell
+|cffffffffMiwp|r {spell:109964}
 # Smoke Bomb 3m
 |cfffff569Kaulaa|r {spell:76577}
 # Avert Harm 3m
@@ -53,8 +56,26 @@
 {time:0:30,SCC:134123:1}|cfff58cbaMiwmcdoo|r {spell:31821}
 
 
+|cffc79c6eMeche|r
+|cff00ff96Okaasan|r
+|cffffffffMiwp|r
+|cffff7d0aLiwwinn|r
+|cffff7d0aBjort|r
+|cffc79c6eKekkonenx|r
+|cff0070deWyldana|r
+|cff40c7ebNeversaynoto|r
+|cffabd473Jalak|r
+|cffff7d0aDeezwhisker|r
 
-{time:00:23,SCC:134123:1}Light Spectrum 1 - |cff0070deWyldfyre|r {spell:108280}  |cffc79c6eKekkonenx|r {spell:97462}  |cffc79c6eKekkonenx|r {spell:114203}  |cffc79c6eMeche|r {spell:114203}
-{time:00:33,SCC:134123:1}Light Spec
 
-|cffabd473Jalak|r 
+
+|cffc79c6eMeche|r
+|cff00ff96Okaasan|r
+|cffc79c6eKekkonenx|r
+|cffffffffMiwp|r
+|cff8787edXúen|r
+|cff40c7ebNeversaynoto|r
+
+|cffff7d0aLiwwinn|r
+|cffabd473Jalak|r
+|cffff7d0aDeezwhisker|r

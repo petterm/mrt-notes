@@ -1,0 +1,22 @@
+Lust at Softfoot 33%
+Order: Tenderheart > Stonetoe > Softfoot > repeat
+Embodied Gloom interrupt {spell:144018} Corruption Shock
+|cffc79c6eKekkonenx|r > |cfffff569Kaulaa|r > |cffc79c6eMeche|r
+{spell:143812} Mark of Anguish:
+|cffc79c6eKekkonenx|r > |cff8787edXúen|r
+
+{time:0:03,SAA:143546:1} Dark Meditation 1 - |cffc79c6eKekkonenx|r {spell:114203}{spell:97462}
+{time:0:18,SAA:143546:1} Dark Meditation 2 - |cffc79c6eMeche|r {spell:114203}{spell:97462}
+{time:0:33,SAA:143546:1} Dark Meditation 3 - |cffffffffMiwp|r {spell:62618}
+{time:0:43,SAA:143546:1} Dark Meditation 4 - |cffff7d0aLiwwinn|r {spell:740}
+{time:0:03,SAA:143546:2} Dark Meditation 5 - |cffc79c6eKekkonenx|r {spell:114203}{spell:97462}
+{time:0:18,SAA:143546:2} Dark Meditation 6 - |cffc79c6eMeche|r {spell:114203}{spell:97462}
+{time:0:33,SAA:143546:2} Dark Meditation 7 - |cffffffffMiwp|r {spell:62618}
+{time:0:43,SAA:143546:2} Dark Meditation 8 - |cffff7d0aLiwwinn|r {spell:740}
+
+{p:meche}
+- 3 Healers
+- Position Stonefoot outside bubble, raid in 2 groups on edges
+- One tank on each add during Tenderheart Desperate Measures
+{/p}
+

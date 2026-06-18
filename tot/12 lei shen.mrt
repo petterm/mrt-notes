@@ -1,0 +1,22 @@
+|cffffff00P1 position|r {diamond} 
+{time:00:40} Decapitate 1 - |cffc79c6eMeche|r {spell:97462}{spell:871}  |cffffffffMiwp|r {spell:33206}  |cffff7d0aLiwwinn|r {spell:102342}
+
+|cffffff00Intermission 1|r
+{diamond} |cffc79c6eKekkonenx|r  |cff0070deWyldana|r
+{square} |cffffffffMiwp|r |cffabd473Jalak|r |cffff7d0aBjort|r 
+{triangle} |cff00ff96Okaasan|r |cffc79c6eMeche|r
+{cross} |cffff7d0aLiwwinn|r |cff8787edXúen|r |cff40c7ebNeversaynoto|r
+
+|cffffff00P2 order|r {square}
+Spread at range |cffffffffXven|r |cff40c7ebNeversaynoto|r |cffabd473Jalak|r
+{time:00:40,SCC:136478:1} Fusion Slash 2 - |cffc79c6eMeche|r {spell:871}{spell:1160}  |cffffffffMiwp|r {spell:33206}
+{time:00:40,SCC:136478:2} Fusion Slash 3 - |cffffffffMiwp|r {spell:62618}  |cffff7d0aLiwwinn|r {spell:102342}
+
+|cffffff00Intermission 2|r
+{square} |cffffffffMiwp|r |cffabd473Jalak|r |cffff7d0aBjort|r 
+{triangle} |cff00ff96Okaasan|r |cffc79c6eMeche|r |cffc79c6eKekkonenx|r  |cff0070deWyldana|r
+{cross} |cffff7d0aLiwwinn|r |cff8787edXúen|r |cff40c7ebNeversaynoto|r
+
+|cffffff00P3|r
+{time:00:11,SAA:136889:1}Wind 1 - |cffc79c6eKekkonenx|r {spell:97462} {spell:114203}
+{time:00:11,SAA:136889:26}Wind 2 - |cffc79c6eMeche|r {spell:97462} {spell:114203}

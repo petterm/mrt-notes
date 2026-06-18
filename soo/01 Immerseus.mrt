@@ -1,0 +1,17 @@
+Marks starting left of large area.
+{rt8} {rt7} {rt6} {rt5} {rt4} {rt3} {rt2}
+
+{rt8} |cff00ff96Okaasan|r
+{rt7} |cfffff569Kaulaa|r |cffffffffMiwp|r
+{rt6} |cffc79c6eKekkonenx|r
+{rt5} |cff40c7ebNeversaynoto|r
+{rt4} |cffabd473Jalak|r |cffff7d0aLiwwinn|r
+{rt3} |cffc79c6eMeche|r
+{rt2} |cff8787edXúen|r |cffff7d0aDeezwhisker|r
+
+{p:meche}
+- Possible tank swap on {spell:143436} Corrosive Blast
+- {spell:143309} Swirl always going clockwise
+- Stop attacking on X stacks of {spell:143574} Swelling Corruption (or too many ads)
+- Damage blobs give {spell:143459} Sha Residue on death
+{/p}
