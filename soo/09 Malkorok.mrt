@@ -1,0 +1,16 @@
+Order: {rt6} {rt5} {rt4} {rt3} {rt2} {rt1}
+{rt6} |cffff7d0aDeezwhisker|r
+{rt5} |cff40c7ebNeversaynoto|r
+{rt4} |cffabd473Jalak|r
+{rt3} |cffff7d0aLiwwinn|r
+{rt2} |cff8787edXúen|r / |cfffff569Kaulaa|r
+{rt1} |cffc79c6eMeche|r / |cff00ff96Okaasan|r
+
+{time:0:02,SCS:142879,1} Blood Rage 1 - |cffc79c6eKekkonenx|r {spell:114030}  |cffff7d0aLiwwinn|r {spell:102342}
+{time:0:12,SCS:142879,1} Blood Rage 2 - |cffc79c6eMeche|r {spell:114030}  |cffff7d0aDeezwhisker|r {spell:102342}
+
+{p:meche}
+- Swap on ~15 stacks
+- OT tanks blobs
+- Ranged dps blobs
+{/p}
